@@ -1,0 +1,30 @@
+.navbar{
+    background-color: rgb(45, 189, 81);
+    color: white;
+    height: 65px;
+    width: 100%;
+    
+}
+.header{
+    width: 100%;
+    padding: 0px;
+   
+}
+.navbar-brand{
+    font-weight: 800;
+    color: rgb(245, 245, 15);
+}
+
+#navbarSupportedContent a{
+color: white;
+font-size: 18px;
+font-weight: 420px;
+}
+#rat{
+    color: rgb(245, 245, 15);
+    text-shadow: 4px black; 
+}
+#we a{
+    color: black;
+    font-size: 14px;
+}

@@ -1,0 +1,12 @@
+/* src/App.css */
+.App-header {
+    background-color: #282c34;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+}

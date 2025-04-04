@@ -1,0 +1,36 @@
+.rq{
+    float: left;
+
+}
+.container{
+    margin-top: 20px;
+}
+.rai{
+
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+.er p{
+font-size: 19px;
+padding: 10px;
+}
+.er h1{
+    color:  rgb(54, 77, 207);
+    text-shadow:20px black;
+    
+}
+.hu{ 
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+.hu  p{
+    font-size: 19px;
+}
+.hu h1{
+    color:  rgb(54, 77, 207);
+    text-shadow:20px black;  
+}

@@ -1,0 +1,61 @@
+.introp p{
+font-size: 22px;
+padding: 20px;
+text-align: center;
+align-items: center;
+justify-content: center;
+}
+.introp h3{
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    margin-bottom: 20px;
+}
+.introp{
+    padding: 20px;
+    margin-top: 30px;
+   
+}
+.chu{
+
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.cha{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 18px;
+}
+.voi{
+  padding: 20px;
+}
+.voi p{
+    font-size: 20px;
+}
+ .ra img{
+    width: 100%;
+    height: 50%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+ }
+
+
+ 
+.ra {
+    transition: transform 0.2s;
+}
+
+.ra img:hover {
+    transform: scale(1.05);
+}
+.re{
+
+    font-size: 19px;
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}

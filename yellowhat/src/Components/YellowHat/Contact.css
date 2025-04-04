@@ -1,0 +1,9 @@
+.hu{
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.hu p{
+    font-size: 20px;
+}

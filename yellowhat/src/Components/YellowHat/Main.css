@@ -1,0 +1,27 @@
+.log{
+    width: 100%;
+}
+.ka{
+    margin-top: 30px;
+    margin-bottom: 20px;
+    border: 2px 5px  10px black dotted;
+}
+.tuut{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 20px;
+}
+.hq{
+    margin-top: 20px;
+    margin-bottom: 30px;
+    align-items: top;
+}
+.chui{
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+    

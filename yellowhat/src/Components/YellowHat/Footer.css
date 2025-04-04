@@ -1,0 +1,30 @@
+.cha{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  
+}
+.thu{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+    background-color: rgb(41, 41, 40);
+    padding: 40px;
+   
+}
+.tu{ 
+    margin-top: 20px;
+    height: 2px;
+    background-color: rgb(65, 57, 57);
+}
+.btn a{
+    color: white;
+    font-size: 17px;
+    font-weight: 400;
+    text-shadow: 1px 1px 2px rgb(27, 27, 27)
+}
+.cha h4{
+    color: white;
+    text-shadow: 1px 1px 2px rgb(27, 27, 27)
+}
