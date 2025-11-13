@@ -3,8 +3,10 @@ import React from 'react'
 const Welcome = () => {
   return (
     <div className="container-fluid rat">
-        
-        <h1>Welcome to Yello Hat</h1>
+        <div>
+          <img src="" alt="error " srcset="" />
+        </div>
+        <h1>Welcome to Yellow Hat</h1>
         <p>Full Stack Development refers to the development 
             of both front end(client side) and back end
             (server side) portions of web application.

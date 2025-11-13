@@ -27,7 +27,8 @@ Know More</a>
 <img className='log' src={logo}/>
 </div>
             </div>
-            <div className="row chui">
+            
+ <div className="row chui">
             
 <div className='col-lg-6'>
 <img className='log' src={logo1}  />
